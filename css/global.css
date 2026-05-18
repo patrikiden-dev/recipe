@@ -1,0 +1,123 @@
+@charset "UTF-8";
+/*
+|--------------------------------------------------------------------------
+| Styles: Minimal for this Project
+|--------------------------------------------------------------------------
+| https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Organizing
+|
+|--------------------------------------------------------------------------
+*/
+
+:root {
+    --gray-01: #f8f8f8;
+    --gray-02: #f2f2f2;
+    --gray-03: #eeeeee;
+    --gray-04: #cccccc;
+    --gray-05: #acacac;
+    --gray-06: #6b6b6b;
+    --gray-07: #5a5d64;
+    --gray-08: #3d3d3d;
+    --gray-09: #2b2c30;
+    --gray-10: #242424;
+
+    --color-primary: #e45257;
+    --color-primary-hover: #cd4a4e;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    /* DEBUG CSS: background: rgb(182 216 250 / 0.06) !important; */
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+*:not(dialog) {
+    margin: 0;
+}
+
+html {
+    scrollbar-gutter: stable;
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+html:focus-within {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    line-height: 1.5;
+    text-rendering: optimizeSpeed;
+}
+
+body > header,
+footer {
+    flex: none;
+}
+
+main {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+}
+
+.container {
+    display: flow-root;
+    box-sizing: content-box;
+    margin: 0 auto;
+    max-width: 1280px;
+    width: 100%;
+    outline: none;
+}
+
+section {
+    display: flow-root;
+}
+
+article {
+    display: flow-root;
+    padding: 0 1rem;
+}
+
+.flex-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    .flex-wrapper {
+        flex-direction: column;
+    }
+}
+
+ul,
+ol {
+    padding: 0 1rem;
+}
+
+hr {
+    border-top: 0.1rem solid var(--gray-03);
+}

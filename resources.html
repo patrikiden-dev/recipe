@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<!-- Always have a locale in html start tag:
+ A full ISO locale code typically combines a two-letter language code (ISO 639-1) and a two-letter
+ country code (ISO 3166-1 alpha-2) in the format language-COUNTRY (e.g., en-US for English-United States).
+ These codes are essential for identifying regional variations in language, currency, and date formats in software.
+ - Language (ll): ISO 639-1 code (e.g., en, es, sv).
+ - Region (CC): ISO 3166-1 Alpha-2 code (e.g., US, GB, DE).
+ - Format: Lowercase language + Uppercase Country, separated by a hyphen or underscore (e.g., en-US or en_US)
+ Examples: 'sv', 'sv-SE', 'en-US'.
+ -->
+
+<head>
+    <!--
+      IMPORTANT:
+      The first two lines in head should always be the charset and viewport. Charset is to ensure the data in the HTML
+      document is encoded the right way. Viewport need to be set so the CSS code will function correct and responsive.
+     -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--
+      Title (SEO):
+      Title tags should be 550 pixels or fewer, typically 50–60 characters, even though AI systems and search
+      engines don’t enforce a maximum length.
+      The reason to keep title tags brief is that search systems may truncate or rewrite titles that are too long
+      Capitalizing letters only when needed, as uppercase letters take up more space. Formatting titles in all
+      caps can also make them harder to read.
+      Include your brand name only if needed
+      Use symbols like “&” instead of “and” to save space
+      Choose narrower separators like colons (:) or pipes (|) instead of hyphens (-) and em dashes (—)
+      Usually the same or similar to your H1 tag. Should contain a keyword for SEO.
+      Example: 10 Easy Tips for Beginner Gardening (2026 Guide) | Company
+     -->
+    <title>Pancakes with blueberries | The Recipe Bank</title>
+    <!--
+      Description:
+      Important for SEO and for the HTML file to be valid.
+      Google typically shows max. 165 characters (keep it under 135 chars)
+      Add a “call-to-action” to your description tag (Get | Order | Receive | Read how | How to | Review | Now | Easy)
+      Start your description tag with your main targeted keyword.
+      Every page should have a unique description tag with the emphasis on one specific keyword.
+      Could contain your website name at the end, separated from the first part with a dash, pipe or similar.
+      Example: Discover high-quality, eco-friendly cotton tees. Shop our new summer collection for comfortable,
+      clothing. Get free shipping on orders over ($50) today | Company.
+    -->
+    <meta name="description" content="Discover high-quality, eco-friendly cotton tees. Shop our new summer collection
+    for comfortable, clothing. Get free shipping on orders over ($50) today | Company">
+    <!--
+      Keywords(or phrases):
+      Are not required or used much today in SEO. But it is good to keep check on your keyword.
+      Use your primary keywords in title, description. Do not add website url, email can be ok. Website name is ok.
+      Example: sushi, Mexican, steakhouse, vegan bowls, BBQ, brunch.
+      -->
+    <meta name="keywords" content="sushi, Mexican, steakhouse, vegan bowls, BBQ, brunch">
+    <!--
+      Robots.txt or meta-robots
+      Should not have rules to block or allow bots and other rules. See www.robotstxt.org
+    -->
+    <meta name="robots" content="index, follow">
+    <!--
+      Canonical: (important for SEO)
+      Must have absolute Path to the page from the web root folder. To ensure that there is no duplicate of pages
+      on your website. Must be an absolute path to the web page.
+    -->
+    <link rel="canonical" href="https://www.example.com/">
+    <!--
+      Schema Markup (not required but helps with ranking)
+      Implement relevant schema (e.g., FAQ, Product) to help search engines understand the page content.
+      All URL must be absolute.
+    -->
+    <script type="application/ld+json">
+        {
+            "@context": "http://schema.org",
+            "@type": "Corporation",
+            "name": "The Recipe Bank",
+            "telephone": "08-5667010",
+            "url": "https://www.example.com/",
+            "email": "info@example.com",
+            "description": "Discover high-quality, eco-friendly cotton tees. Shop our new summer collection for comfortable, clothing. Get free shipping on orders over ($50) today Company",
+            "logo": "https://example/img/logotype.svg",
+            "sameAs": [
+                "https://www.linkedin.com/company/",
+                "https://www.youtube.com/company/",
+                "https://www.facebook.com/company/",
+                "https://twitter.com/company/",
+                "https://www.instagram.com/company/"
+            ]
+        }
+    </script>
+    <!--
+      Social Media: OG (Open graph) (Facebook) and Twitter Cards.
+      Not required for SEO. But it can help creating back links and increase SEO ranking if you are active
+      posting content on social media.
+      If using images: SVG is not allowed. Only jpg, png, gif and webp. It is recommended to have a unique image for every page.
+      Recommended Dimensions: 1200 x 630 pixels (16:9 aspect ratio)
+      All URL must be absolute.
+    -->
+    <!--
+      OG (Open graph) (Facebook)
+    -->
+    <meta property="og:title" content="">
+    <meta property="og:description" content="Discover high-quality, eco-friendly cotton tees. Shop our new summer collection for comfortable,
+    clothing. Get free shipping on orders over ($50) today | Company">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.example.com/">
+    <meta property="og:image" content="https://example/img/logotype.png">
+    <meta property="og:locale" content="en">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <!--
+      Twitter Cards
+    -->
+    <meta name=”twitter:card” content=”summary”>
+    <meta name=”twitter:site” content=”@recipebank”>
+    <meta name=”twitter:title” content="10 Easy Tips for Beginner Gardening (2026 Guide) | Company">
+    <meta name=”twitter:description” content="Discover high-quality, eco-friendly cotton tees. Shop our new summer collection for comfortable, clothing. Get free shipping on orders over ($50) today | Company">
+    <meta name=”twitter:image” content=”https://example/img/logotype.png”>
+    <!--
+      Font (storage locally): system-ui, ui-monospace
+    -->
+    <link rel="stylesheet" href="css/font-face.css" fetchpriority="high">
+    <!--
+      CSS styles
+      <link rel="stylesheet" href="css/styles.css" fetchpriority="high">
+    -->
+    <link rel="stylesheet" href="css/global.css" fetchpriority="high">
+    <link rel="stylesheet" href="css/typography.css" fetchpriority="high">
+    <link rel="stylesheet" href="css/navbar.css" fetchpriority="high">
+    <link rel="stylesheet" href="css/media.css" fetchpriority="high">
+    <link rel="stylesheet" href="css/footer.css" fetchpriority="high">
+    <link rel="stylesheet" href="css/slider.css" fetchpriority="high">
+
+    <!--
+      Favicon (I use: https://realfavicongenerator.net) (Require for valid HTML)
+    -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="The Recipe Bank">
+    <link rel="manifest" href="site.webmanifest">
+
+</head>
+<!--
+  SEO content:
+  Use semantic HTML. Use Aria only when needed. No aria is better than bad aria.
+  Only one unique H1 tag, main tag, and all id(#) should also be only a one place in an HTML file.
+  Images: Keep ALT Attribute text on web pages to between 80-125 characters maximum for accessibility purposes.
+  Image tags are required to have an alt attribute, but it should not be empty for SEO purpose and good coding standard.
+  For optimal image SEO in 2026, use high-resolution images with a width of at least 1200px (e.g., 1200x675 or 1200x1200)
+  to ensure eligibility for Google Discover. Keep file sizes under 100KB–200KB for faster loading, utilize WebP format
+  for superior compression, and use srcset to serve appropriately sized images to mobile users.
+  Use different images sizes for responsive breakpoints (one for desktop, mobile at least).
+  Image Compression: TinyPNG or ShortPixel
+  External links: Use standard "follow" links for trusted, reputable sites. Use rel="nofollow" for paid links, ads,
+  or untrusted sites to avoid potential penalties. Also add attribute target="_blank" if you want to open the
+  external link in a new window.
+  Example: <a href="https://example.com" rel="nofollow" target="_blank">Example</a>
+  Use different protocols for email, phone numbers:
+  <a href="mailto:info@lexicon.se">info@lexicon.se</a>
+  <a href="tel:085667010">08-566 70 10</a>
+  Internal Linking: Add 2-3 links to relevant, high-authority pages on your site to support the reader and help indexing.
+  All links should use secure protocol: HTTPS (for security, validate websites and SEO)
+  For SEO-optimized landing pages in 2026, a word count of 500 to 1,000 words is generally recommended to balance
+  comprehensive information with user engagement. While search engines prioritize quality and user intent over length,
+  300 words is typically considered the minimum to provide sufficient context for ranking.
+  Keyword should be in the content of your website like 1-2% of the text. Do not add too many keywords and do not repeat
+  too often, because that will hurt your ranking (that is a rule that applies for the whole website).
+-->
+<body>
+<header>
+    <a href="#main" class="skip-link">Skip to main content</a>
+    <div class="container">
+
+        <a class="logo" href="index.html">
+            <img src="img/logo.svg" width="141" height="40" alt="The Recipe Bank Logotype">
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" aria-current="page" href="resources.html">Resources</a></li>
+                <li><a href="nothing.html">Nothing</a></li>
+            </ul>
+        </nav>
+
+        <label for="nav-toggle" class="nav-toggle-label">
+            <img src="img/svg/hamburger.svg" width="24" height="24" alt="Hamburger menu icon">
+        </label>
+
+    </div>
+</header>
+
+<main id="main">
+    <div class="container">
+
+        <article>
+
+            <header>
+                <a href="#resources">
+                    <h1 id="resources">Resources</h1>
+                </a>
+                <p>
+                    Some resources I have been using during this project.
+                </p>
+            </header>
+
+            <section>
+                <h2>Fonts</h2>
+                <p>
+                    I did take the font-face code from this file. It is using Operating systems fonts, but just to ensure
+                    everything will be function well.
+                </p>
+                <p>
+                    I added these font-face code from Sanitize and added it to my font-face.css file.
+                    <br>
+                    <a href="https://github.com/csstools/sanitize.css/blob/main/system-ui.css" target="_blank">Sanitize CSS system-ui.css</a>
+                </p>
+                <p>
+                    Here is the code to use the system.ui font-family in my CSS code. I copied into my typography.css
+                    <br>
+                    <a href="https://github.com/csstools/sanitize.css/blob/main/typography.css" target="_blank">Sanitize CSS typograph.css</a>
+                </p>
+
+            </section>
+
+            <section>
+                <h2>Favicon</h2>
+                <ul>
+                    <li>
+                        I downloaded a picture from:
+                        <a href="https://www.magnific.com/free-vector/strawberry-fruit-flat-glyph-outline_49610243.htm" target="_blank">
+                            Magnific.com
+                        </a>
+                    </li>
+                    <li>
+                        Open the image in Photoshop where I edit so it would be 512x512px and with a transparent background.
+                        I changed the colors so it would fit my color scheme. Then I saved the file in PNG 24-bit format.
+                    </li>
+                    <li>
+                        Go to <a href="https://www.figma.com" target="_blank">Figma.com</a> and place the new image in the Figma canvas.
+                        Expoert the image to SVG format.
+                    </li>
+                    <li>
+                        Goto <a href="https://realfavicongenerator.net/" target="_blank">Realfavicongenerator.net</a> and upload
+                        your SVG file. Now this website generate a few favicon images and zip all files. You only need
+                        click on the download button to get it.
+                    </li>
+                    <li>
+                        Also copy that code it is shown on the website and paste it inside your HTML somewhere between the head tag.
+                        Preferable at the end!
+                    </li>
+                    <li>
+                        Unzip the downloaded file in the root folder of your website. And now you can open up your website and test it!
+                    </li>
+                </ul>
+
+            </section>
+
+        </article>
+    </div>
+</main>
+
+<footer>
+    <div class="container flex-footer">
+
+        <header class="footer-header">
+            <p>&copy; 2026 The Recipe Bank</p>
+        </header>
+
+        <address>
+            <p>
+                <img src="img/svg/email.svg" width="16" height="16" alt="Email address">
+                <a href="mailto:info@therecipebank.com">info@therecipebank.com</a>
+            </p>
+            <p>
+                <img src="img/svg/phone.svg" width="16" height="16" alt="Email address">
+                <a href="tel:070-5667710">070-566 77 10</a>
+            </p>
+            <p>
+                The Recipe Bank, Sveagatan 2B, 120 66 Stockholm
+            </p>
+        </address>
+
+        <div class="social-media-links">
+
+            <a href="https://github.com/patrikiden-dev" class="icons" target="_blank">
+                <img src="img/svg/github.svg" width="36" height="36" alt="Github Profile: Patrik Iden">
+            </a>
+
+            <a href="https://www.facebook.com/patrikiden/" target="_blank">
+                <img src="img/svg/facebook.svg" width="36" height="36" alt="Facebook Profile: Patrik Iden">
+            </a>
+
+            <a href="https://x.com/patrik_iden" target="_blank">
+                <img src="img/svg/twitter.svg" width="36" height="36" alt="Twitter Profile: Patrik Iden">
+            </a>
+
+            <a href="https://www.instagram.com/patrikiden/" class="social" target="_blank">
+                <img src="img/svg/instagram.svg" width="36" height="36" alt="Instagram Profile: Patrik Iden">
+            </a>
+
+            <a href="https://www.youtube.com/@patrikiden" class="social" target="_blank" >
+                <img src="img/svg/youtube.svg" width="36" height="36" alt="Youtube Profile: Patrik Iden">
+            </a>
+
+            <a href="https://www.linkedin.com/in/patrikiden/" class="social" target="_blank">
+                <img src="img/svg/linkedin.svg" width="36" height="36" alt="Linkedin Profile: Patrik Iden">
+            </a>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>

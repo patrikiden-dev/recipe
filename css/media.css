@@ -1,0 +1,56 @@
+@charset "UTF-8";
+/*
+|--------------------------------------------------------------------------
+| Media
+|--------------------------------------------------------------------------
+*/
+
+audio,
+iframe,
+img,
+picture,
+video,
+canvas,
+svg {
+    vertical-align: middle;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+iframe {
+    border-style: none;
+}
+
+.video {
+    aspect-ratio: 16 / 9;
+}
+
+figure {
+    margin: 0 0 1rem 0;
+    position: relative;
+}
+
+figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 0.25rem 0.25rem;
+    /*
+    background: linear-gradient(to top, hsla(230, 40%, 5%, 0.75), hsla(230, 40%, 5%, 0));
+    */
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.mobile-landing-page {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .mobile-landing-page {
+        display: block;
+    }
+}
